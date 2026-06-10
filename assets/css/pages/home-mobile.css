@@ -1,0 +1,91 @@
+
+    /* This file is auto-generated from a `scss` file with the same name */
+
+.videobgwrapper{overflow:hidden;position:absolute;z-index:0;width:100%;height:100%;top:0;left:0;pointer-events:none;border-radius:inherit}.videobgframe{position:absolute;width:101%;height:100%;top:50%;left:50%;transform:translateY(-50%) translateX(-50%);object-fit:fill}#dm video.videobgframe{margin:0}@media (max-width:767px){.dmRoot .dmPhotoGallery.newPhotoGallery:not(.photo-gallery-done){min-height:80vh}}@media (min-width:1025px){.dmRoot .dmPhotoGallery.newPhotoGallery:not(.photo-gallery-done){min-height:45vh}}@media (min-width:768px) and (max-width:1024px){.responsiveTablet .dmPhotoGallery.newPhotoGallery:not(.photo-gallery-done){min-height:45vh}}#dm [data-show-on-page-only]{display:none!important}#dmRoot div.stickyHeaderFix div.site_content{margin-top:0!important}#dmRoot div.stickyHeaderFix div.hamburger-header-container{position:relative}
+    
+
+
+
+    :root {
+  --color_1: rgba(50,51,90,1);
+  --color_2: rgba(168,154,143,1);
+  --color_3: rgba(250,250,250,1);
+  --color_4: rgba(248,248,248,1);
+  --color_5: rgba(245,245,245,1);
+  --max-content-width_1: 1200px;
+}
+
+
+@font-face {
+  font-family: "DudaSansVF";
+  src: url("/assets/fonts/DudaSansVF-edd7_400.ttf");
+  font-weight: 400;
+  font-style: normal;
+}
+
+img[width][height] {
+  height: auto;
+}
+
+  body[data-page-alias="home"] #dm [data-show-on-page-only="home"] {
+    display: block !important;
+  }
+
+
+
+
+    
+
+
+    
+
+
+
+
+    
+
+
+    
+
+
+    @media (min-width: 1025px) { [data-version] .size-48, [data-version] .font-size-48 {--font-size: 48;}[data-version] .size-18, [data-version] .font-size-18 {--font-size: 18;}[data-version] .size-15, [data-version] .font-size-15 {--font-size: 15;}[data-version] .size-136, [data-version] .font-size-136 {--font-size: 136;}[data-version] .size-24, [data-version] .font-size-24 {--font-size: 24;}[data-version] .size-12, [data-version] .font-size-12 {--font-size: 12;}[data-version] .size-56, [data-version] .font-size-56 {--font-size: 56;}[data-version] .size-14, [data-version] .font-size-14 {--font-size: 14;} }@media (min-width: 768px) and (max-width: 1024px) { [data-version] .t-size-41, [data-version] .t-font-size-41 {--font-size: 41;}[data-version] .t-size-16, [data-version] .t-font-size-16 {--font-size: 16;}[data-version] .t-size-14, [data-version] .t-font-size-14 {--font-size: 14;}[data-version] .t-size-60, [data-version] .t-font-size-60 {--font-size: 60;}[data-version] .t-size-20, [data-version] .t-font-size-20 {--font-size: 20;}[data-version] .t-size-12, [data-version] .t-font-size-12 {--font-size: 12;}[data-version] .t-size-36, [data-version] .t-font-size-36 {--font-size: 36;} }@media (max-width: 767px) { [data-version] .m-size-30, [data-version] .m-font-size-30 {--font-size: 30;}[data-version] .m-size-16, [data-version] .m-font-size-16 {--font-size: 16;}[data-version] .m-size-14, [data-version] .m-font-size-14 {--font-size: 14;}[data-version] .m-size-40, [data-version] .m-font-size-40 {--font-size: 40;}[data-version] .m-size-19, [data-version] .m-font-size-19 {--font-size: 19;}[data-version] .m-size-12, [data-version] .m-font-size-12 {--font-size: 12;}[data-version] .m-size-22, [data-version] .m-font-size-22 {--font-size: 22;} }
+
+
+
+
+  .dmDesktopBody:not(.editGrid) [data-anim-desktop]:not([data-anim-desktop='none']), .dmDesktopBody:not(.editGrid) [data-anim-extended] {
+    visibility: hidden;
+  }
+
+  .dmDesktopBody:not(.editGrid) .dmNewParagraph[data-anim-desktop]:not([data-anim-desktop='none']), .dmDesktopBody:not(.editGrid) .dmNewParagraph[data-anim-extended] {
+    visibility: hidden !important;
+  }
+
+  #dmRoot:not(.editGrid) .flex-element [data-anim-extended] {
+    visibility: hidden;
+  }
+
+
+
+    @font-face {
+  font-family: "Poppins Fallback";
+  src: local('Arial');
+  ascent-override: 92.326%;
+  descent-override: 30.7753%;
+  line-gap-override: 8.793%;
+  size-adjust: 113.7274%;
+}@font-face {
+  font-family: "Work Sans Fallback";
+  src: local('Arial');
+  ascent-override: 82.1016%;
+  descent-override: 21.4523%;
+  size-adjust: 113.2743%;
+  line-gap-override: 0%;
+ }@font-face {
+  font-family: "Aboreto Fallback";
+  src: local('Arial');
+  ascent-override: 69.3425%;
+  descent-override: 17.1492%;
+  size-adjust: 134.1168%;
+  line-gap-override: 0%;
+ }
